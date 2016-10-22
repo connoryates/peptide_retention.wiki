@@ -1,4 +1,3 @@
-# Home
 
 If you are new to Perl, checkout this [link](https://qntm.org/files/perl/perl.html) for a quick start
 
