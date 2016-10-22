@@ -1,0 +1,17 @@
+# Needed Perl development
+
+- The test suite needs to be expanded
+- Returned data structures from ```Peptide::Model``` need to be re-organized to allow for multiple algorithm computations and real retention data
+- Standardize exception handling
+- Create template rendering routes in ```lib/Dashboard/Routes```
+- Build and implement caching module 
+- Add more statistical computations 
+
+# Systems
+
+- Need a devoted development server
+- Implement ```Redis```
+
+# Database
+
+- The database schema needs to be re-worked with ```foreign keys``` that reference different retention algorithm computations and real retention time
