@@ -5,7 +5,8 @@
 - Standardize exception handling
 - Create template rendering routes in ```lib/Dashboard/Routes```
 - Build and implement caching module 
-- Add more statistical computations 
+- Add more statistical computations
+- Clean up any unused or unwanted modules
 
 # Systems
 
