@@ -59,3 +59,7 @@ $ perl scripts/correlation --type $type
 Where accepted types are: ```bull_breese_retention``` or ```peptide_length_retention``` which correlate the ```bull_breese``` values with the retention time or the length of the peptide to the retention time.
 
 The correlation calculations are done with the Perl module: ```Statistics::Basic```
+
+## Hint
+
+If you find this API useful, but don't have a dedicated server for it, not to worry! Run this on an Raspberry Pi!
