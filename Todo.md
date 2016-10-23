@@ -11,6 +11,7 @@
 - Clean up any unused or unwanted modules
 - Replace ```die``` and ```warn``` statements with ```Carp```
 - Create and implement logging
+- Create API key management
 
 # Systems
 
