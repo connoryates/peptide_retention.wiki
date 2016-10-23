@@ -56,6 +56,6 @@ If you want to correlate your dataset after you've compiled your data, run this 
 $ perl scripts/correlation --type $type
 ```
 
-Where accepted types are: ```bull_breese retention``` or ```peptide_length_retention``` which correlate the ```bull_breese``` values with the retention time or the length of the peptide to the retention time.
+Where accepted types are: ```bull_breese_retention``` or ```peptide_length_retention``` which correlate the ```bull_breese``` values with the retention time or the length of the peptide to the retention time.
 
 The correlation calculations are done with the Perl module: ```Statistics::Basic```
