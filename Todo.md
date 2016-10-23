@@ -15,8 +15,9 @@
 # Systems
 
 - Need a devoted development server
-- Implement ```Redis```
+- ~~Implement ```Redis```~~
 
 # Database
 
 - The database schema needs to be re-worked with ```foreign keys``` that reference different retention algorithm computations and real retention time
+- Rename database and tables to be more generic
