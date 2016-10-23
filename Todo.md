@@ -16,6 +16,7 @@
 - Support more than one filter type for Model method ```get_peptide_retention_filtered_data```
     - Filter in database queries instead of in-memory
     - Support algorithm filters
+- Refactor correlation route names
 
 # Systems
 
