@@ -13,7 +13,7 @@
 - Replace ```die``` and ```warn``` statements with ```Carp```
 - Create and implement logging
 - Create API key management
-- Support more than one filter type for Model method in ```get_peptide_retention_filtered_data```
+- Support more than one filter type for Model method ```get_peptide_retention_filtered_data```
     - Filter in database queries instead of in-memory
     - Support algorithm filters
 
