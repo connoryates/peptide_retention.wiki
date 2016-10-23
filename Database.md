@@ -4,7 +4,7 @@ The seed data is not available through this repo, you must either provide your o
 
 # ORM
 
-This app uses a neat tool called [Mesoderm](http://search.cpan.org/~gbarr/Mesoderm-0.121140/lib/Mesoderm.pm) to automatically build the Object Relational Mapper from a supplied ```DBI``` connection. ```Mesoderm``` is a thin layer on top of ```DBIx::Class::Schema``` that delegates all ```DBIx::Class::ResultSet``` functionality to your supplied ``Schema``` package. Run the script:
+This app uses a neat tool called [Mesoderm](http://search.cpan.org/~gbarr/Mesoderm-0.121140/lib/Mesoderm.pm) to automatically build the Object Relational Mapper from a supplied ```DBI``` connection. ```Mesoderm``` is a thin layer on top of ```DBIx::Class::Schema``` that delegates all ```DBIx::Class::ResultSet``` functionality to your supplied ```Schema``` package. Run the script:
 
 ```
 perl dev-bin/scaffold.pl
