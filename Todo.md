@@ -1,10 +1,10 @@
 # Needed Perl development
 
-- The test suite needs to be expanded
+- **The test suite needs to be expanded**
 - Returned data structures from ```Peptide::Model``` need to be re-organized to allow for multiple algorithm computations and real retention data
 - Standardize exception handling
 - Create template rendering routes in ```lib/Dashboard/Routes```
-- Build and implement caching module 
+- ~~Build and implement caching module~~
 - Add more statistical computations
 - Clean up any unused or unwanted modules
 - Replace ```die``` and ```warn``` statements with ```Carp```
