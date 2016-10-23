@@ -78,7 +78,7 @@ Please see the ```README``` for set up instructions. If you already have the API
   - example request:
 
      ```
-         $ curl --data "peptide_length=17" http://0.0.0.0:5000/api/v1/retention/correlate
+         $ curl --data "peptide_length=17" http://0.0.0.0:5000/api/v1/correlate/bull_breese/peptide_length
      ```
 
 # Finding correlation data
