@@ -30,6 +30,12 @@ Please see the ```README``` for set up instructions. If you already have the API
          }
     ```
 
+  - example request:
+
+     ```
+         $ curl --data "peptide=K" http://0.0.0.0:5000/api/v1/retention/peptide/info
+     ```
+
 ### ```POST /api/v1/retention/peptide/add```
 
     
@@ -43,10 +49,33 @@ Please see the ```README``` for set up instructions. If you already have the API
 
   - Returned data structure: ```HTTP status code```
 
+  - example request:
+
+     ```
+         $ curl --data "peptide=K;retention_time=-2.1" http://0.0.0.0:5000/api/v1/retention/peptide/add
+     ```
 
 
+### POST /api/v1/retention/correlate
 
+  - Params:
+    ```
+        { peptide_length => INT },
+    ```
 
+  - Returned data structure: 
+
+     ```json
+         {
+             "correlation" : "-0.95"
+         }
+     ```
+
+  - example request:
+
+     ```
+         $ curl --data "peptide_length=17" http://0.0.0.0:5000/api/v1/retention/correlate
+     ```
 
 # Finding correlation data
 
