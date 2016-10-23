@@ -1,6 +1,6 @@
 This app currently uses ```Postgres 9.6``` for all data storage. The schema file is located in ```db/schema.sql```.
 
-The seed data is not available through this repo
+The seed data is not available through this repo, you must either provide your own seed data or contact connor.t.yates@gmail.com to request a seed file
 
 # ORM
 
