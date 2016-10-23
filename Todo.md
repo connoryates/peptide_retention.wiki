@@ -14,6 +14,7 @@
 - Create and implement logging
 - Create API key management
 - Support more than one filter type for Model method in ```get_peptide_retention_filtered_data```
+    - Filter in database queries instead of in-memory
 
 # Systems
 
