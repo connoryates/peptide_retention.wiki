@@ -3,7 +3,7 @@
 - **The test suite needs to be expanded**
 - **Database and tables need to be renamed**
     - Model will need to reflect changes
-- Expose correlation end point and deprecate script
+- ~~Expose correlation end point~~ and deprecate script
 - Returned data structures from ```Peptide::Model``` need to be re-organized to allow for multiple algorithm computations and real retention data
 - Standardize exception handling
 - Create template rendering routes in ```lib/Dashboard/Routes```
