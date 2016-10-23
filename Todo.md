@@ -17,6 +17,7 @@
     - Filter in database queries instead of in-memory
     - Support algorithm filters
 - Refactor correlation route names
+- ~~Add length column to database~~
 
 # Systems
 
