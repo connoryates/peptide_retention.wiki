@@ -1,6 +1,6 @@
 # What is this API?
 
-This API is for finding correlation in peptide sequences based on the peptide's [Bull and Breese](https://books.google.com/books?id=X9kNmgbgJjQC&pg=PA185&lpg=PA185&dq=bull+and+breese+values&source=bl&ots=MkabEcUw3i&sig=IyZ7JWUUur0LcKQgNduHn342K-c&hl=en&sa=X&ved=0ahUKEwiFyrzUie_PAhVJq1QKHW0TB5QQ6AEIGzAA#v=onepage&q=bull%20and%20breese%20values&f=false) values and predicted or real retention time in HPLC columns.
+This API is for finding correlation in peptide sequences based on the peptide's [Bull and Breese](https://books.google.com/books?id=X9kNmgbgJjQC&pg=PA185&lpg=PA185&dq=bull+and+breese+values&source=bl&ots=MkabEcUw3i&sig=IyZ7JWUUur0LcKQgNduHn342K-c&hl=en&sa=X&ved=0ahUKEwiFyrzUie_PAhVJq1QKHW0TB5QQ6AEIGzAA#v=onepage&q=bull%20and%20breese%20values&f=false) value and predicted or real retention time in HPLC columns.
 
 # How do I use this API?
 
