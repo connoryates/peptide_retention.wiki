@@ -25,7 +25,8 @@ Please see the ```README``` for set up instructions. If you already have the API
                 "peptide" : "K",
                 "predicted_retention" : -2.1,
                 "prediction_algorithm" : "hodges",
-                "bullbreese" : 0.46
+                "bullbreese" : 0.46,
+                "length" : 1
              }
          }
     ```
