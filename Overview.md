@@ -56,7 +56,7 @@ Please see the ```README``` for set up instructions. If you already have the API
      ```
 
 
-### POST /api/v1/retention/correlate
+### POST /api/v1/correlate/bull_breese/peptide_length
 
   - Params:
     ```
