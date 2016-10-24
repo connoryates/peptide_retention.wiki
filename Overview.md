@@ -45,9 +45,9 @@ Please see the ```README``` for set up instructions. If you already have the API
   - Params:
     ```
         {
-            peptide        => $peptide,
-            retention_time => $time,
-            method         => $method,
+            peptide             => $peptide,
+            retention_time      => $time,
+            retention_algorithm => $algorithm,
         },
     ```
 
