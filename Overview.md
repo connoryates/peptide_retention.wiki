@@ -39,7 +39,7 @@ Please see the ```README``` for set up instructions. If you already have the API
          $ curl --data "peptide=K" http://0.0.0.0:5000/api/v1/retention/peptide/info
      ```
 
-### ```POST /api/v1/retention/peptide/add```
+### ```[POST PUT PATCH] /api/v1/retention/peptide/add```
 
     
   - Params:
@@ -48,6 +48,7 @@ Please see the ```README``` for set up instructions. If you already have the API
             peptide             => $peptide,
             retention_time      => $time,
             retention_algorithm => $algorithm,
+            predicted_time      => $predicted,
         },
     ```
 
@@ -56,16 +57,12 @@ Please see the ```README``` for set up instructions. If you already have the API
   - example request:
 
      ```
-         $ curl --data "peptide=K;retention_time=-2.1" http://0.0.0.0:5000/api/v1/retention/peptide/add
+         $ curl --data "peptide=K;retention_time=-2.1;predicted=-2.1;algorithm=hodges" http://0.0.0.0:5000/api/v1/retention/peptide/add
      ```
 
 
-### ```POST /api/v1/correlate/bull_breese/peptide_length```
+### ```GET /api/v1/correlate/bullbreese/:length```
 
-  - Params:
-    ```
-        { peptide_length => INT },
-    ```
 
   - Returned data structure: 
 
@@ -78,7 +75,7 @@ Please see the ```README``` for set up instructions. If you already have the API
   - example request:
 
      ```
-         $ curl --data "peptide_length=17" http://0.0.0.0:5000/api/v1/correlate/bull_breese/peptide_length
+         $ curl -X GET http://0.0.0.0:5000/api/v1/correlate/bullbreese/4
      ```
 
 # Finding correlation data
